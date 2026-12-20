@@ -18,10 +18,10 @@ A zero-dependency MuseScore 4 plugin that converts and imports **ABC notation** 
 
 ## Installation
 
-1. Download or clone this repository into your MuseScore 4 Plugins folder:
-   * **Windows:** `%USERPROFILE%\Documents\MuseScore4\Plugins\`
-   * **macOS:** `~/Documents/MuseScore4/Plugins/`
-   * **Linux:** `~/Documents/MuseScore4/Plugins/`
+1. Download or clone this repository into a subfolder of your MuseScore 4 Plugins folder:
+   * **Windows:** `%USERPROFILE%\Documents\MuseScore4\Plugins\abc-import-local\`
+   * **macOS:** `~/Documents/MuseScore4/Plugins/abc-import-local/`
+   * **Linux:** `~/Documents/MuseScore4/Plugins/abc-import-local/`
 2. Ensure both `abc-import-local.qml` and `abc2xml.js` (plus any icon/thumbnail file) are in the same folder.
 3. Open **MuseScore 4** and go to **Plugins → Plugin Manager**.
 4. Check the box next to **ABC Import (Local)** and click **OK**.
@@ -72,4 +72,4 @@ Open the plugin via **Plugins → ABC Import (Local)**.
 
 ## License
 
-*(Add your preferred license here—e.g., MIT or GPL-3.0.)*
+This project is released into the public domain under the [CC0 1.0 Universal](LICENSE) license.
